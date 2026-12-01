@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "titulo": "Entender defineProps com TypeScript",
+    "descricao": "Criar uma interface para as props do componente filho e passar os valores corretamente a partir do componente pai.",
+    "topico": "defineProps",
+    "dificuldade": "basico",
+    "concluida": true
+  },
+  {
+    "id": 2,
+    "titulo": "Emitir eventos com defineEmits",
+    "descricao": "Fazer o componente filho avisar o pai quando o usuário clicar em concluir ou remover uma tarefa.",
+    "topico": "defineEmits",
+    "dificuldade": "basico",
+    "concluida": false
+  },
+  {
+    "id": 3,
+    "titulo": "Usar v-for, v-if e v-show corretamente",
+    "descricao": "Diferenciar quando remover elementos do DOM (v-if) e quando apenas alternar a visibilidade CSS (v-show), além de usar :key no v-for.",
+    "topico": "Diretivas",
+    "dificuldade": "basico",
+    "concluida": false
+  },
+  {
+    "id": 4,
+    "titulo": "Criar vínculo bidirecional com defineModel",
+    "descricao": "Sincronizar os filtros de busca e status entre App.vue e BarraFiltros.vue usando defineModel e v-model.",
+    "topico": "defineModel",
+    "dificuldade": "intermediario",
+    "concluida": false
+  },
+  {
+    "id": 5,
+    "titulo": "Expor métodos do filho com defineExpose",
+    "descricao": "Permitir que o componente pai foque o input ou limpe o formulário do filho através de uma template ref.",
+    "topico": "defineExpose",
+    "dificuldade": "intermediario",
+    "concluida": false
+  },
+  {
+    "id": 6,
+    "titulo": "Compartilhar estado na árvore com provide e inject",
+    "descricao": "Enviar preferências do App.vue diretamente para um componente neto sem precisar passar props por todos os níveis intermediários.",
+    "topico": "provide / inject",
+    "dificuldade": "avancado",
+    "concluida": false
+  },
+  {
+    "id": 7,
+    "titulo": "Controlar Lifecycle Hooks e Watchers",
+    "descricao": "Carregar dados no onMounted, limpar temporizadores no onUnmounted e reagir a mudanças de estado com watch e computed.",
+    "topico": "Lifecycle & Watch",
+    "dificuldade": "intermediario",
+    "concluida": false
+  }
+]
